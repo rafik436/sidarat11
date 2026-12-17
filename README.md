@@ -1,2 +1,0 @@
-# sidarat11
-afopjiuvgh
